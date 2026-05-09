@@ -68,12 +68,12 @@ public class TabEscalamiento : UserControl
         // Escalado: x'=sx·x  y'=sy·y  (luego a pantalla)
         var esc = GraficoUtil.ToScreen(
             _original.Select(p => new PointF(_sx * p.X, _sy * p.Y)).ToArray(), cx, cy);
-        using var br = new SolidBrush(Color.FromArgb(80, 0, 180, 0));
+        using var br = new SolidBrush(Color.FromArgb(80, 255, 105, 180));
         g.FillPolygon(br, esc);
-        g.DrawPolygon(new Pen(Color.Green, 2), esc);
+        g.DrawPolygon(new Pen(Color.Pink, 2), esc);
 
         g.DrawString("Original", new Font("Segoe UI", 8), Brushes.Gray, 4, 4);
-        g.DrawString($"Escalado sx={_sx:F1} sy={_sy:F1}", new Font("Segoe UI", 8), Brushes.Green, 4, 18);
+        g.DrawString($"Escalado sx={_sx:F1} sy={_sy:F1}", new Font("Segoe UI", 8), Brushes.Pink, 4, 18);
     }
 
     private static TrackBar CrearTrack(int min, int max, int val)
