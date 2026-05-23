@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "g1JlSVW0aXs=",
+  "dgSpecHash": "rgv1Bg9YZX0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\marti\\OneDrive\\WORKSPACES\\SCHOOL\\MIXTO\\2026-S1-T1\\Graficacion\\U2Graficacion2D\\U2Graficacion2D\\U2Graficacion2D.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\mario\\Downloads\\U2Graficacion2D\\U2Graficacion2D\\U2Graficacion2D.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mario\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.13\\microsoft.netcore.app.ref.9.0.13.nupkg.sha512",
+    "C:\\Users\\mario\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.13\\microsoft.windowsdesktop.app.ref.9.0.13.nupkg.sha512",
+    "C:\\Users\\mario\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.13\\microsoft.aspnetcore.app.ref.9.0.13.nupkg.sha512",
+    "C:\\Users\\mario\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.13\\microsoft.netcore.app.host.win-x64.9.0.13.nupkg.sha512"
+  ],
   "logs": []
 }
