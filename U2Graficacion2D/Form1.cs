@@ -14,7 +14,8 @@ public partial class Form1 : Form
         AgregarTab("2.3.2 B-Spline",      new TabBSpline());
         AgregarTab("2.4 Fractales",       new TabFractales());
         AgregarTab("2.5 Fuentes",         new TabFuentes());
-        AgregarTab("Escalamiento 3d Mario", new TabEscalamiento3D());
+        AgregarTab("Escalamiento 3d Mario", new TabEscalamiento3DMario());
+        AgregarTab("Interpolado Mario", new TabInterpolacionMario());
     }
 
     private void AgregarTab(string titulo, Control contenido)

@@ -11,7 +11,7 @@ public struct Point3D
     public Point3D(float x, float y, float z) { X = x; Y = y; Z = z; }
 }
 
-public class TabEscalamiento3D : UserControl
+public class TabEscalamiento3DMario : UserControl
 {
     private readonly Point3D[] _cubeVertices = {
         new(-40, -40, -40),
@@ -35,7 +35,7 @@ public class TabEscalamiento3D : UserControl
     private readonly Label _lblInfo;
     private readonly Panel _canvas;
 
-    public TabEscalamiento3D()
+    public TabEscalamiento3DMario()
     {
         _canvas = new Panel { Dock = DockStyle.Fill, BackColor = Color.FromArgb(20, 20, 20) };
         _canvas.Paint += OnPaint;
